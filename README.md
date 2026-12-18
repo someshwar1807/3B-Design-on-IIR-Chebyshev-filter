@@ -52,6 +52,13 @@ plot(w/%pi, abs(HW));
 
 xlabel('Normalized Digital Frequency (w)'); ylabel('Magnitude'); title('Frequency Response of Chebyshev IIR LPF');
 
+# CALCULATION :
+<img width="941" height="1599" alt="image" src="https://github.com/user-attachments/assets/0753cc60-e58d-4657-84ef-d34dd0a6d8ce" />
+<img width="945" height="1599" alt="image" src="https://github.com/user-attachments/assets/6a1fc030-94fc-4474-ab6f-44fc5efdbbc4" />
+<img width="816" height="1600" alt="image" src="https://github.com/user-attachments/assets/a9c28428-3ec0-4bd0-8908-e2fdb231f5df" />
+<img width="979" height="1600" alt="image" src="https://github.com/user-attachments/assets/3ad0789b-3475-435b-98ec-5dce33c322ed" />
+
+
 
 # OUTPUT: 
 <img width="1051" height="1599" alt="image" src="https://github.com/user-attachments/assets/6aed7ed9-7bb2-47c0-8493-76c21d77ca00" />
